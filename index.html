@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Karanraj P — SQL Developer building Python ETL pipelines and data integration solutions.">
+  <meta name="theme-color" content="#080d18">
+  <title>Karanraj P | Data Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Karanraj home"><span class="brand-mark">K</span><span>KARANRAJ<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO DATA & ETL OPPORTUNITIES</div>
+        <p class="hero-kicker">SQL DEVELOPER <span>/</span> PYTHON ETL</p>
+        <h1>Turning data into<br><span class="gradient-text">reliable pipelines.</span></h1>
+        <p class="hero-description">I'm Karanraj, a SQL Developer with 3 years of experience in database development, data transformation and production support. I'm expanding that foundation into Python-based data engineering.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-ghost" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="meta-icon">⌖</i> Chennai, India</span>
+          <span><i class="meta-icon">⌘</i> SQL · Python · ETL</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of a data pipeline">
+        <div class="visual-glow"></div>
+        <div class="pipeline-card">
+          <div class="terminal-top"><span></span><span></span><span></span><small>pipeline_flow.py</small></div>
+          <div class="pipeline-body">
+            <div class="code-line"><b>01</b><span class="code-purple">source</span> = <span class="code-green">"REST API"</span></div>
+            <div class="code-line"><b>02</b><span class="code-purple">data</span> = <span class="code-blue">extract</span>(source)</div>
+            <div class="code-line"><b>03</b><span class="code-purple">clean</span> = <span class="code-blue">transform</span>(data)</div>
+            <div class="code-line"><b>04</b><span class="code-purple">load</span>(clean, <span class="code-green">"SQL Server"</span>)</div>
+            <div class="code-line"><b>05</b><span class="code-muted"># validate and log</span></div>
+            <div class="pipeline-flow">
+              <div class="flow-node"><span class="flow-icon">↗</span><small>API</small></div>
+              <span class="flow-arrow">····›</span>
+              <div class="flow-node"><span class="flow-icon">▦</span><small>Pandas</small></div>
+              <span class="flow-arrow">····›</span>
+              <div class="flow-node"><span class="flow-icon">▤</span><small>SQL</small></div>
+            </div>
+            <div class="terminal-status"><span class="status-dot"></span> PIPELINE READY <span class="status-time">ETL / 01</span></div>
+          </div>
+        </div>
+        <div class="floating-chip chip-python"><span>Py</span> Python</div>
+        <div class="floating-chip chip-sql"><span>▤</span> SQL Server</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-shell about-section" id="about">
+      <div class="section-label"><span>01</span> ABOUT ME</div>
+      <div class="about-grid">
+        <div>
+          <h2>Strong SQL roots.<br><span class="muted-heading">Growing data engineering skills.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>My professional experience is built around SQL Server, stored procedures, query optimization, data validation and supporting business-critical applications. I enjoy solving data problems and making database workflows more efficient.</p>
+          <p>I'm now applying that experience to Python ETL development — extracting data from REST APIs, transforming it with Pandas, loading it into SQL Server and making pipeline execution observable through logging.</p>
+          <div class="fact-row">
+            <div class="fact"><strong>3 years</strong><span>SQL development</span></div>
+            <div class="fact"><strong>SQL + Python</strong><span>Current focus</span></div>
+            <div class="fact"><strong>Chennai</strong><span>India</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell skills-section" id="skills">
+      <div class="section-label"><span>02</span> TECHNICAL TOOLKIT</div>
+      <div class="section-heading-row">
+        <h2>Tools I work with<span class="accent">.</span></h2>
+        <p>Built through professional SQL development and hands-on Python pipeline projects.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-icon purple">⌘</div><h3>Database & SQL</h3>
+          <p>MS SQL Server, T-SQL, stored procedures, functions, joins, indexing, query optimization and performance tuning.</p>
+          <div class="skill-tags"><span>SQL Server</span><span>T-SQL</span><span>Data Modeling</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon blue">Py</div><h3>Python & Data</h3>
+          <p>Python, Pandas, data cleaning, transformation, duplicate handling, CSV and JSON processing.</p>
+          <div class="skill-tags"><span>Python</span><span>Pandas</span><span>Requests</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon green">⇄</div><h3>ETL & Integration</h3>
+          <p>REST API extraction, SQLAlchemy, PyODBC, data validation, database loading and CSV exports.</p>
+          <div class="skill-tags"><span>ETL</span><span>REST APIs</span><span>SQLAlchemy</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon orange">⌁</div><h3>Development Tools</h3>
+          <p>Git and GitHub, Python logging, JSON configuration, environment variables and debugging.</p>
+          <div class="skill-tags"><span>Git</span><span>GitHub</span><span>Logging</span></div>
+        </article>
+      </div>
+      <div class="learning-strip"><span class="learning-pulse"></span><div><strong>Currently expanding</strong><p>AWS fundamentals · PySpark · Apache Airflow</p></div><span class="learning-note">LEARNING ROADMAP</span></div>
+    </section>
+
+    <section class="section-shell projects-section" id="projects">
+      <div class="section-label"><span>03</span> SELECTED PROJECT</div>
+      <div class="section-heading-row">
+        <h2>Work in practice<span class="accent">.</span></h2>
+        <p>A hands-on pipeline demonstrating API integration, data transformation and relational database loading.</p>
+      </div>
+      <article class="project-card">
+        <div class="project-main">
+          <div class="project-topline"><span class="project-index">PROJECT / 001</span><span class="project-live"><i></i> GITHUB REPOSITORY</span></div>
+          <h3>Python API to<br>SQL Server ETL Pipeline</h3>
+          <p class="project-summary">An end-to-end Python pipeline that extracts product data from the DummyJSON REST API, transforms it with Pandas, loads it into Microsoft SQL Server and exports the processed output to CSV.</p>
+          <div class="project-tags"><span>Python</span><span>Pandas</span><span>REST API</span><span>SQL Server</span><span>SQLAlchemy</span><span>PyODBC</span><span>Logging</span></div>
+          <a class="text-link" href="https://github.com/Karanprathap/python-data-pipeline-sqlserver" target="_blank" rel="noopener">View source code <span>↗</span></a>
+        </div>
+        <div class="project-visual">
+          <div class="project-visual-title">DATA FLOW <span>● LIVE DESIGN</span></div>
+          <div class="project-step"><div class="step-symbol api-symbol">↗</div><div><b>01 / EXTRACT</b><span>DummyJSON REST API</span></div></div>
+          <div class="step-connector"></div>
+          <div class="project-step"><div class="step-symbol pandas-symbol">▦</div><div><b>02 / TRANSFORM</b><span>Pandas · clean · deduplicate</span></div></div>
+          <div class="step-connector"></div>
+          <div class="project-step"><div class="step-symbol sql-symbol">▤</div><div><b>03 / LOAD</b><span>SQLAlchemy · SQL Server</span></div></div>
+          <div class="step-connector"></div>
+          <div class="project-step"><div class="step-symbol file-symbol">⇩</div><div><b>04 / OUTPUT</b><span>CSV export · execution logs</span></div></div>
+          <div class="project-footnote">CONFIGURATION · VALIDATION · ERROR HANDLING</div>
+        </div>
+      </article>
+      <div class="project-note"><span>↳</span> Next improvements on my roadmap: incremental loading, API pagination, automated tests and pipeline orchestration.</div>
+    </section>
+
+    <section class="section-shell experience-section" id="experience">
+      <div class="section-label"><span>04</span> EXPERIENCE & EDUCATION</div>
+      <div class="experience-grid">
+        <div>
+          <h2>Professional<br><span class="muted-heading">journey.</span></h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">JUL 2023 — PRESENT</span>
+              <h3>MS SQL Developer / Application Support</h3>
+              <p class="company">Mahindra Holidays & Resorts India Ltd. <span>· Chennai</span></p>
+              <ul>
+                <li>Develop and optimize SQL queries, stored procedures and functions for business-critical applications.</li>
+                <li>Work on ETL workflows, data validation, cleansing and transformation.</li>
+                <li>Apply query optimization and indexing strategies to improve database and reporting performance.</li>
+                <li>Resolve production data issues and perform root-cause analysis.</li>
+                <li>Support database operations, data migration and deployment activities for a Property Management System.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="education-panel">
+          <div class="education-icon">⌂</div>
+          <span class="timeline-date">EDUCATION</span>
+          <h3>Bachelor of Science<br>in Mathematics</h3>
+          <p>DG Vaishnav College</p>
+          <span class="education-year">2019 — 2022</span>
+          <div class="education-divider"></div>
+          <span class="timeline-date">CAREER DIRECTION</span>
+          <h3>Python ETL Developer<br>/ Data Engineer</h3>
+          <p>Building on SQL and database experience with practical Python data pipeline development.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-shell contact-inner">
+        <div class="section-label"><span>05</span> CONTACT</div>
+        <h2>Let's build something<br><span class="gradient-text">with data.</span></h2>
+        <p>I'm interested in SQL, Python ETL, data integration and junior Data Engineering opportunities.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:karanprathap03@gmail.com">Email me <span>↗</span></a>
+          <a class="button button-ghost" href="https://github.com/Karanprathap" target="_blank" rel="noopener">GitHub profile <span>↗</span></a>
+        </div>
+        <div class="contact-details">
+          <a href="mailto:karanprathap03@gmail.com">karanprathap03@gmail.com</a>
+          <span>Chennai, India</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">K</span><span>KARANRAJ<span class="brand-dot">.</span></span></a>
+    <span>Designed & built as a personal data engineering portfolio.</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
